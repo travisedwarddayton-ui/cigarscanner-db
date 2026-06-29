@@ -1,0 +1,19 @@
+# bulk data — derived/large, not versioned (raw zone + blobs + DB + caches)
+data/images/
+data/products/
+data/lines/
+data/falkor/
+data/*.jsonl
+data/*.log
+# ops backups may contain the machine crontab — keep out of git
+ops/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# keep (small, meaningful): *.py, *.md, flavor_wheel.json,
+# data/dimensions.json (controlled vocab), data/catalog.json (manifest)
+!data/dimensions.json
+!data/catalog.json

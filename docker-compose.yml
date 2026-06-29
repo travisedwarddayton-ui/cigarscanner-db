@@ -1,0 +1,10 @@
+services:
+  falkordb:
+    image: falkordb/falkordb:latest
+    container_name: cigarscanner_falkordb
+    ports:
+      - "6385:6379"          # host 6385 -> avoid clashing with other projects on 6379
+      - "3010:3000"          # FalkorDB Browser UI
+    volumes:
+      - ./data/falkor:/data
+    restart: unless-stopped

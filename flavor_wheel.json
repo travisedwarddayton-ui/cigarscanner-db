@@ -1,0 +1,19 @@
+{
+  "_doc": "Controlled flavor/experience taxonomy. Maps the 66 grounded community tags onto a standard cigar flavor-wheel structure + separate non-flavor axes. Domain vocab lives here as DATA, not in code.",
+  "flavor_families": {
+    "Sweet/Dessert": ["sweet", "vanilla", "creamy", "honey", "toffee", "sugar", "marshmallow", "milky"],
+    "Nutty": ["hazelnut", "walnut"],
+    "Spice": ["pepper", "cinnamon", "ginger", "mint", "herbal"],
+    "Earth/Wood": ["earthy", "toasty", "mineral", "grass"],
+    "Coffee/Roast": ["coffee"],
+    "Floral/Citrus": ["floral", "aromatic", "lemon", "orange", "apple"],
+    "Barrel": ["bourbon", "whiskey", "rum", "wine"]
+  },
+  "body_scale": {"mild": 1, "mellow": 1, "mild to medium": 2, "medium": 3, "medium to strong": 4, "full bodied": 5, "strong": 5},
+  "construction": ["good construction", "bad construction", "good burn", "bad burn", "veiny", "inconsistent", "easy"],
+  "sentiment": ["favorite", "best", "fantastic", "excellent", "decent", "good flavor", "smooth", "smooth flavor", "complex", "full of flavor", "natural"],
+  "value": ["good price", "pricey", "everyday"],
+  "shade_hint": ["maduro"],
+  "ordinal_strength": ["Mild", "Mild-Medium", "Medium", "Medium-Full", "Full"],
+  "ordinal_shade": ["Double Claro", "Claro", "Colorado Claro", "Colorado", "Colorado Maduro", "Maduro", "Oscuro"]
+}
