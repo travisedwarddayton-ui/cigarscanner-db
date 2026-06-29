@@ -124,3 +124,21 @@ Git initialized; commits `d3bf7b9` (graph + embeddings + vision) and `63fa2da`
   embedding entity-resolution (GPU pass after vision).
 - TODO: re-point webapp Browse/Humidor to the master too (Feed/Flavors already
   on master); embedding-ER crosswalk; dedup vision size-variants.
+
+---
+
+## Session 2026-06-29 (cont.) — fused feed + embedding entity resolution
+
+- **Fused social feed**: `import_social.py` linked 14,691 cigarscanner-social
+  posts to master products by cigar_hint→name (~55% exact, same source). Feed
+  rebuilt to ONE fused post = community photo + RICH taxonomy facts (brand,
+  origin, strength, wrapper, vitola, ring, community+CA ratings, price, flavor) —
+  the VL caption (deemed useless) dropped from the feed.
+- **Embedding entity resolution** (`entity_resolution.py`): embeds CA cigars in
+  the shared Qwen-4096 space, cosine-matches to the master product vector index.
+  Cross-doc templates put true matches at 0.15–0.30, so pure cosine@0.15 only hit
+  6.3%. HYBRID rule (cosine<0.15 OR cosine<0.30 + name-token containment≥0.5)
+  raised CA coverage to **20.7%** catalog-wide, **~56% on the feed** (popular
+  cigars are the rated ones). Candidates cached in data/ca_match.json (re-tunable
+  via --apply-only, no re-embed). Precision spot-checked OK.
+  Ceiling is natural: CA rates a different/overlapping set than Neptune sells.
