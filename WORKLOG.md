@@ -100,3 +100,27 @@ its embed_service if needed.
 ### Repo
 Git initialized; commits `d3bf7b9` (graph + embeddings + vision) and `63fa2da`
 (Phase B). Bulk data (images/products/DB) gitignored.
+
+---
+
+## Session 2026-06-29 (cont.) — UI, feed, images, one-master federation
+
+- **UI (live :8088, cigar-aficionado-db webapp)**: added a **Flavors** discover tab
+  (flavor wheel → cigars → detail with an SVG **flavor radar**, taxonomy chips,
+  hero image, live Qwen-4096 "similar" rail) powered by the cigarscanner master
+  via `webapp/cs.py`. Rebuilt the **Feed** into image-only **vLLM product posts**
+  (hero image + VL caption), `/api/cs/feed`. Image mount `/csimg`.
+- **Image linking**: confirmed every downloaded file is an Image node and every
+  downloaded image is linked (0 orphans). `link_line_images.py` propagated the
+  shared line-band to image-less siblings (+632) → **13,712/19,872 imaged (69%)**.
+  Remaining 6,141 have NO source asset; only 19 are re-fetchable.
+- **One master catalog (split-brain)**: no DB-replication split brain (both
+  single masters). Logical fix: `cigarscanner` = SINGLE MASTER catalog;
+  `cigar_knowledge` (20,083 CA cigars + 54k forum posts) demoted to a
+  culture/ratings SOURCE. `federate_to_master.py` builds a Product.ca_id
+  crosswalk + copies CA score/notes onto the master. String matching tops out
+  ~5-10% (CA vs Neptune names diverge); kept high-precision (0.8 containment,
+  1,083 confident links). HIGH-RECALL crosswalk = TODO via shared-space
+  embedding entity-resolution (GPU pass after vision).
+- TODO: re-point webapp Browse/Humidor to the master too (Feed/Flavors already
+  on master); embedding-ER crosswalk; dedup vision size-variants.
