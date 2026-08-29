@@ -1,0 +1,18 @@
+[scrub] 16598 prodimgl files → clean twins (nowm-first)
+[scrub] 1000/16598 nowm=0 orig=0 skip=1003 fail=0 17237/s
+[scrub] 2000/16598 nowm=253 orig=6 skip=1742 fail=0 146/s
+[scrub] 3000/16598 nowm=1221 orig=17 skip=1770 fail=0 50/s
+[scrub] 4000/16598 nowm=2121 orig=53 skip=1830 fail=0 38/s
+[scrub] 5000/16598 nowm=2988 orig=145 skip=1871 fail=0 33/s
+[scrub] 6000/16598 nowm=3931 orig=178 skip=1895 fail=1 31/s
+[scrub] 7000/16598 nowm=4855 orig=203 skip=1946 fail=1 30/s
+[scrub] 8000/16598 nowm=5754 orig=270 skip=1988 fail=1 29/s
+[scrub] 9000/16598 nowm=6557 orig=441 skip=2026 fail=1 27/s
+[scrub] 10000/16598 nowm=7360 orig=581 skip=2061 fail=1 26/s
+[scrub] 11000/16598 nowm=8271 orig=648 skip=2085 fail=1 26/s
+[scrub] 12000/16598 nowm=9231 orig=677 skip=2098 fail=1 26/s
+[scrub] 13000/16598 nowm=9894 orig=977 skip=2130 fail=1 24/s
+[scrub] 14000/16598 nowm=9894 orig=1974 skip=2134 fail=1 21/s
+[scrub] 15000/16598 nowm=9894 orig=2970 skip=2138 fail=1 18/s
+[scrub] 16000/16598 nowm=9894 orig=4011 skip=2153 fail=1 17/s
+[scrub] DONE nowm=9894 orig=4534 skip=2169 fail=1 in 1037s

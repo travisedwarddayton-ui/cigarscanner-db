@@ -1,0 +1,37 @@
+[neptune] dimensions done: 351 values across 9 dimensions
+[neptune] products: 19872 files
+[neptune] products 2000/19872 3410/s
+[neptune] products 4000/19872 3983/s
+[neptune] products 6000/19872 4308/s
+[neptune] products 8000/19872 4482/s
+[neptune] products 10000/19872 4614/s
+[neptune] products 12000/19872 4705/s
+[neptune] products 14000/19872 4766/s
+[neptune] products 16000/19872 4807/s
+[neptune] products 18000/19872 4842/s
+[neptune] products done: 19872 products, 28006 images
+[neptune] social 20000 31168/s
+[neptune] social 40000 32083/s
+[neptune] social 60000 32348/s
+[neptune] social 80000 33555/s
+[neptune] social 100000 34170/s
+[neptune] social 120000 34659/s
+[neptune] social 140000 35026/s
+[neptune] social 160000 35192/s
+[neptune] social 180000 35439/s
+[neptune] social 200000 35644/s
+[neptune] social 220000 35744/s
+[neptune] social 240000 35836/s
+[neptune] social 260000 35978/s
+[neptune] social 280000 35982/s
+[neptune] social 300000 35944/s
+[neptune] social done: 318420 posts
+
+[neptune] === REPLICATION COMPLETE ===
+   neptune.dimensions: 351
+   neptune.product_attributes: 19,872
+   neptune.product_images: 28,006
+   neptune.product_prices: 19,872
+   neptune.product_ratings: 19,872
+   neptune.products: 19,872
+   neptune.social_posts: 318,420
